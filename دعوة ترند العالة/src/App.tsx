@@ -82,7 +82,7 @@ function Envelope({ opened, revealed, onOpen }: { opened: boolean; revealed: boo
     <Artwork name="envelope-flap" className={`absolute inset-x-0 top-0 z-10 h-[69%] w-full origin-top transition-transform duration-700 ${opened ? '[transform:rotateX(-172deg)]' : ''}`} />
     <div id="envelope-greeting" aria-hidden={!revealed} className={`absolute inset-x-[9%] bottom-[86%] z-20 origin-bottom rounded-t-md border border-[#b9844c] bg-[linear-gradient(130deg,#fff9e9_15%,#fbeacb_75%,#f2d6aa)] px-3 pt-4 pb-6 text-center shadow-[0_16px_26px_-12px_#3f131eaa,inset_0_0_0_4px_#fff5e1,inset_0_0_0_5px_#d8ad7c] transition-[transform,opacity] duration-700 ease-out ${opened ? 'opacity-100 motion-safe:delay-250 [transform:translateY(0)_rotateX(6deg)]' : 'pointer-events-none opacity-0 [transform:translateY(86%)_rotateX(-22deg)_scale(.92)]'}`}>
       <Rosette className="mx-auto mb-1 size-5 text-copper sm:size-7" />
-      <h2 ref={greeting} tabIndex={revealed ? -1 : undefined} className="font-display text-[clamp(1.15rem,5.6vw,1.9rem)] leading-tight font-bold focus-visible:outline-2 focus-visible:outline-offset-2">يا هلا بيك في لمّة العالة اجواء شوية بنكهة ليبية </h2>
+      <h2 ref={greeting} tabIndex={revealed ? -1 : undefined} className="font-display text-[clamp(1.15rem,5.6vw,1.9rem)] leading-tight font-bold focus-visible:outline-2 focus-visible:outline-offset-2">يا هلا بيك في لمّة العالة، اجواء شتوية بنكهة ليبية </h2>
       <p className="mt-2 text-base leading-snug">الشاهي على النار، واللّمة ما تحلاش إلا بيك.</p>
       <p className="mt-1 text-[clamp(1.05rem,4vw,1.25rem)] leading-tight font-bold">تنوّرينا فيها بحضورك</p>
     </div>
@@ -137,7 +137,7 @@ function Countdown() {
       <Rosette className="pointer-events-none absolute -top-16 -right-16 -z-10 size-50 text-[#b87c54]/25 sm:size-64" />
       <Rosette className="pointer-events-none absolute -bottom-16 -left-16 -z-10 size-50 text-[#b87c54]/25 sm:size-64" />
       <p className="mb-2 text-sm font-semibold text-[#f0c98f]">نعدّوا الأيام للّمة</p>
-      <h2 id="countdown-title" className="font-display text-3xl font-bold sm:text-5xl">قدّاش باقي على المناسبة؟</h2>
+      <h2 id="countdown-title" className="font-display text-3xl font-bold sm:text-5xl">قدّاش باقي على المة؟</h2>
       <div role="timer" aria-label="الوقت المتبقي للمناسبة" className="mx-auto mt-7 grid max-w-lg grid-cols-4 gap-2 sm:gap-4">
         {units.map(({ label, value }) => <div key={label} className="rounded-lg border border-[#dcaa7660] bg-[#561b26] px-1 py-3 shadow-[inset_0_1px_0_#ebb88450,0_5px_0_#351019] sm:py-4">
           <div className="font-display text-[clamp(1.55rem,6vw,3rem)] leading-none font-semibold tabular-nums" dir="ltr">{String(value).padStart(2, '0')}</div>
