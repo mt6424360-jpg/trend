@@ -40,7 +40,7 @@ jobs:
 
       - name: Build
         working-directory: './دعوة ترند العالة'
-        run: pnpm run build -- --base=/trend/
+        run: pnpm run build --base=/trend/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
