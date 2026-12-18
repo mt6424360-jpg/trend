@@ -82,7 +82,7 @@ function Envelope({ opened, revealed, onOpen }: { opened: boolean; revealed: boo
     <Artwork name="envelope-flap" className={`absolute inset-x-0 top-0 z-10 h-[69%] w-full origin-top transition-transform duration-700 ${opened ? '[transform:rotateX(-172deg)]' : ''}`} />
     <div id="envelope-greeting" aria-hidden={!revealed} className={`absolute inset-x-[9%] bottom-[86%] z-20 origin-bottom rounded-t-md border border-[#b9844c] bg-[linear-gradient(130deg,#fff9e9_15%,#fbeacb_75%,#f2d6aa)] px-3 pt-4 pb-6 text-center shadow-[0_16px_26px_-12px_#3f131eaa,inset_0_0_0_4px_#fff5e1,inset_0_0_0_5px_#d8ad7c] transition-[transform,opacity] duration-700 ease-out ${opened ? 'opacity-100 motion-safe:delay-250 [transform:translateY(0)_rotateX(6deg)]' : 'pointer-events-none opacity-0 [transform:translateY(86%)_rotateX(-22deg)_scale(.92)]'}`}>
       <Rosette className="mx-auto mb-1 size-5 text-copper sm:size-7" />
-      <h2 ref={greeting} tabIndex={revealed ? -1 : undefined} className="font-display text-[clamp(1.15rem,5.6vw,1.9rem)] leading-tight font-bold focus-visible:outline-2 focus-visible:outline-offset-2">يا هلا بيك في لمّة العالة!</h2>
+      <h2 ref={greeting} tabIndex={revealed ? -1 : undefined} className="font-display text-[clamp(1.15rem,5.6vw,1.9rem)] leading-tight font-bold focus-visible:outline-2 focus-visible:outline-offset-2">يا هلا بيك في لمّة العالة اجواء شوية بنكهة ليبية </h2>
       <p className="mt-2 text-base leading-snug">الشاهي على النار، واللّمة ما تحلاش إلا بيك.</p>
       <p className="mt-1 text-[clamp(1.05rem,4vw,1.25rem)] leading-tight font-bold">تنوّرينا فيها بحضورك</p>
     </div>
