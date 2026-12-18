@@ -32,20 +32,20 @@ jobs:
         with:
           node-version: 20
           cache: pnpm
-          cache-dependency-path: 'دعوة تزند العائلة/pnpm-lock.yaml'
+          cache-dependency-path: 'دعوة ترند العالة/pnpm-lock.yaml'
 
       - name: Install dependencies
-        working-directory: './دعوة تزند العائلة'
+        working-directory: './دعوة ترند العالة'
         run: pnpm install --frozen-lockfile
 
       - name: Build
-        working-directory: './دعوة تزند العائلة'
+        working-directory: './دعوة ترند العالة'
         run: pnpm run build -- --base=/trend/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './دعوة تزند العائلة/dist'
+          path: './دعوة ترند العالة/dist'
 
   deploy:
     needs: build
