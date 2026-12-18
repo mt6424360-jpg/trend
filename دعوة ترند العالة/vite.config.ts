@@ -4,7 +4,9 @@ import tailwindcss from '@tailwindcss/vite'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const siteConfiguration: FigmaSiteConfiguration = {}
+const siteConfiguration: FigmaSiteConfiguration = {
+  title: 'دعوة ترند العالة',
+}
 
 
 // Vite config — https://vitejs.dev/config/
